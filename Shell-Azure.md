@@ -1,0 +1,1 @@
+https://shell.azure.com/
